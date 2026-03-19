@@ -1,0 +1,275 @@
+{
+  "US": {
+    "en": [
+      "usa",
+      "u.s.a",
+      "united states",
+      "united states of america",
+      "america",
+      "us"
+    ],
+    "fr": [
+      "etats unis",
+      "états unis",
+      "etats-unis",
+      "états-unis",
+      "amerique"
+    ],
+    "de": [
+      "usa",
+      "vereinigte staaten",
+      "vereinigte staaten von amerika",
+      "amerika"
+    ]
+  },
+  "GB": {
+    "en": [
+      "uk",
+      "u.k",
+      "great britain",
+      "britain",
+      "united kingdom",
+      "gb"
+    ],
+    "fr": [
+      "royaume-uni",
+      "royaume uni",
+      "grande-bretagne"
+    ],
+    "de": [
+      "vereinigtes königreich",
+      "grossbritannien",
+      "großbritannien",
+      "uk"
+    ]
+  },
+  "AE": {
+    "en": [
+      "uae",
+      "u.a.e",
+      "united arab emirates"
+    ],
+    "fr": [
+      "eau",
+      "émirats arabes unis",
+      "emirats arabes unis",
+      "emirats"
+    ],
+    "de": [
+      "vae",
+      "vereinigte arabische emirate"
+    ]
+  },
+  "CH": {
+    "en": [
+      "switzerland",
+      "ch",
+      "swiss"
+    ],
+    "fr": [
+      "suisse",
+      "ch"
+    ],
+    "de": [
+      "schweiz",
+      "ch"
+    ]
+  },
+  "VA": {
+    "en": [
+      "vatican",
+      "holy see",
+      "vatican city"
+    ],
+    "fr": [
+      "vatican",
+      "saint-siege",
+      "saint-siège",
+      "cite du vatican",
+      "cité du vatican"
+    ],
+    "de": [
+      "vatikan",
+      "heiliger stuhl"
+    ]
+  },
+  "PS": {
+    "en": [
+      "palestine",
+      "state of palestine"
+    ],
+    "fr": [
+      "palestine",
+      "etat de palestine",
+      "état de palestine"
+    ],
+    "de": [
+      "palästina",
+      "staat palästina"
+    ]
+  },
+  "RU": {
+    "en": [
+      "russia",
+      "russian federation"
+    ],
+    "fr": [
+      "russie",
+      "fédération de russie",
+      "federation de russie"
+    ],
+    "de": [
+      "russland",
+      "russische föderation",
+      "russische foederation"
+    ]
+  },
+  "TR": {
+    "en": [
+      "turkey",
+      "tuerkei"
+    ],
+    "fr": [
+      "turquie",
+      "turkiye",
+      "türkiye"
+    ],
+    "de": [
+      "türkei",
+      "tuerkei"
+    ]
+  },
+  "KR": {
+    "en": [
+      "south korea",
+      "republic of korea"
+    ],
+    "fr": [
+      "corée du sud",
+      "coree du sud"
+    ],
+    "de": [
+      "südkorea",
+      "suedkorea"
+    ]
+  },
+  "KP": {
+    "en": [
+      "north korea",
+      "dprk"
+    ],
+    "fr": [
+      "corée du nord",
+      "coree du nord"
+    ],
+    "de": [
+      "nordkorea"
+    ]
+  },
+  "CI": {
+    "en": [
+      "cote divoire",
+      "cote d ivoire",
+      "cote d'ivoire",
+      "ivory coast",
+      "ci"
+    ],
+    "fr": [
+      "côte d'ivoire",
+      "cote d'ivoire",
+      "cote divoire"
+    ],
+    "de": [
+      "elfenbeinküste",
+      "elfenbeinkueste"
+    ]
+  },
+  "CZ": {
+    "en": [
+      "czech republic",
+      "czechia"
+    ],
+    "fr": [
+      "tchéquie",
+      "tchequie",
+      "république tchèque",
+      "republique tcheque"
+    ],
+    "de": [
+      "tschechien",
+      "tschechische republik"
+    ]
+  },
+  "SA": {
+    "en": [
+      "saudi arabia",
+      "ksa"
+    ],
+    "fr": [
+      "arabie saoudite"
+    ],
+    "de": [
+      "saudi-arabien"
+    ]
+  },
+  "CN": {
+    "en": [
+      "people's republic of china",
+      "prc",
+      "china"
+    ],
+    "fr": [
+      "chine"
+    ],
+    "de": [
+      "china",
+      "vr china"
+    ]
+  },
+  "CD": {
+    "en": [
+      "dr congo",
+      "drc",
+      "congo kinshasa",
+      "democratic republic of the congo"
+    ],
+    "fr": [
+      "rdc",
+      "r.d.congo",
+      "congo kinshasa",
+      "république démocratique du congo"
+    ],
+    "de": [
+      "dr kongo",
+      "kongo kinshasa",
+      "demokratische republik kongo"
+    ]
+  },
+  "CF": {
+    "en": [
+      "car",
+      "central african republic"
+    ],
+    "fr": [
+      "rca",
+      "république centrafricaine"
+    ],
+    "de": [
+      "zentralafrikanische republik"
+    ]
+  },
+  "CG": {
+    "en": [
+      "republic of the congo",
+      "congo brazzaville"
+    ],
+    "fr": [
+      "république du congo",
+      "congo brazzaville"
+    ],
+    "de": [
+      "republik kongo",
+      "kongo brazzaville"
+    ]
+  }
+}

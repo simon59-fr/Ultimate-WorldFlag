@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WorldFlag</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fx" class="fx" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🌍</span>
+      <span class="brand-title">WorldFlag</span>
+    </div>
+    <nav class="lang" aria-label="Language">
+      <button class="lang-btn" data-lang="fr" title="Français">FR</button>
+      <button class="lang-btn" data-lang="de" title="Deutsch">DE</button>
+      <button class="lang-btn" data-lang="en" title="English">EN</button>
+    </nav>
+  </header>
+
+  <main class="container" id="app" aria-live="polite">
+    <section class="view" id="view-home">
+      <h1 data-i18n="home_title">Choose a mode</h1>
+      <div id="loader" class="muted" style="margin:6px 0">Loading dataset…</div>
+      <div class="grid">
+        <article class="card">
+          <h2 data-i18n="easy_title">Learn easily</h2>
+          <p class="muted" data-i18n="easy_desc">4 choices, no timer.</p>
+          <button class="primary start-btn" id="go-easy" data-i18n="start" disabled>Start</button>
+        </article>
+        <article class="card">
+          <h2 data-i18n="learn_title">Learn (hard)</h2>
+          <p class="muted" data-i18n="learn_desc">All countries, free input, no timer.</p>
+          <button class="primary start-btn" id="go-learn" data-i18n="start" disabled>Start</button>
+        </article>
+        <article class="card">
+          <h2 data-i18n="quiz_title">Quiz</h2>
+          <p class="muted" data-i18n="quiz_desc">100 countries in 15 min (slightly easier).</p>
+          <button class="primary start-btn" id="go-quiz" data-i18n="start" disabled>Start</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- EASY (MCQ) -->
+    <section class="view" id="view-easy" hidden>
+      <div class="bar">
+        <button class="ghost" id="back-home-e" data-i18n="back">← Back</button>
+        <div class="pill" id="easy-progress">0/0</div>
+      </div>
+      <div class="flag-wrap gradient-frame" id="easy-frame"><img id="easy-flag" class="flag" alt="" /></div>
+      <div class="qa">
+        <div id="easy-choices" class="choices"></div>
+        <div id="easy-feedback" class="feedback" aria-live="polite"></div>
+        <button class="primary" id="easy-next" data-i18n="next" disabled>Next</button>
+      </div>
+      <section class="results" id="easy-results" hidden>
+        <h2 data-i18n="results">Results</h2>
+        <p id="easy-score"></p>
+        <p id="easy-faults"></p>
+        <button class="primary" id="easy-restart" data-i18n="restart">Restart</button>
+      </section>
+    </section>
+
+    <!-- LEARN (HARD) -->
+    <section class="view" id="view-learn" hidden>
+      <div class="bar">
+        <button class="ghost" id="back-home-1" data-i18n="back">← Back</button>
+        <div class="pill" id="learn-progress">0/0</div>
+      </div>
+      <div class="flag-wrap gradient-frame" id="learn-frame"><img id="learn-flag" class="flag" alt="" /></div>
+      <div class="qa">
+        <label class="label" for="learn-input" data-i18n="type_country">Type the country:</label>
+        <div class="row">
+          <input id="learn-input" class="input" autocomplete="off" spellcheck="false" />
+          <button class="primary" id="learn-check" data-i18n="check">Check</button>
+        </div>
+        <div id="learn-feedback" class="feedback" aria-live="polite"></div>
+        <button class="primary" id="learn-next" data-i18n="next" disabled>Next</button>
+      </div>
+      <section class="results" id="learn-results" hidden>
+        <h2 data-i18n="results">Results</h2>
+        <p id="learn-score"></p>
+        <p id="learn-faults"></p>
+        <button class="primary" id="learn-restart" data-i18n="restart">Restart</button>
+      </section>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="view" id="view-quiz" hidden>
+      <div class="bar">
+        <button class="ghost" id="back-home-2" data-i18n="back">← Back</button>
+        <div class="pill" id="quiz-timer">15:00</div>
+        <div class="pill" id="quiz-progress">0/100</div>
+      </div>
+      <div class="flag-wrap gradient-frame" id="quiz-frame"><img id="quiz-flag" class="flag" alt="" /></div>
+      <div class="qa">
+        <label class="label" for="quiz-input" data-i18n="type_country">Type the country:</label>
+        <div class="row">
+          <input id="quiz-input" class="input" autocomplete="off" spellcheck="false" />
+          <button class="primary" id="quiz-check" data-i18n="check">Check</button>
+        </div>
+        <div id="quiz-feedback" class="feedback" aria-live="polite"></div>
+        <button class="primary" id="quiz-next" data-i18n="next" disabled>Next</button>
+      </div>
+      <section class="results" id="quiz-results" hidden>
+        <h2 data-i18n="results">Results</h2>
+        <p id="quiz-score"></p>
+        <p id="quiz-faults"></p>
+        <button class="primary" id="quiz-restart" data-i18n="restart">Restart</button>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="muted">WorldFlag • GitHub Pages • <span data-i18n="contact_note">in case of problem or advice</span> <a href="mailto:Simon.bielmann@stud.sekhausen.ch">Simon.bielmann@stud.sekhausen.ch</a></span>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="utils.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
